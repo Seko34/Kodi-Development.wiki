@@ -70,7 +70,7 @@ L'addon est capable d'exécuter un service à chaque démarrage de Kodi. Ce serv
 
 Pour cela, la fonctionnalité doit être activée dans les paramètres.
 
-> _Techniquement_: Chaque films ou épisodes seront enregistrer au format .strm avec un fichier .nfo dans le répertoire indiqué dans les paramètre. 
+> _Techniquement_: Chaque films ou épisodes seront enregistrés au format .strm avec un fichier .nfo dans le répertoire indiqué dans les paramètres. 
 
 ___
 
