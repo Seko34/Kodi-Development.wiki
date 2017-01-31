@@ -2,6 +2,6 @@
 
 Vous trouverez ici tous les paramètres associés à l'addon UltraStream et leurs fonctionnement.
 
-* [[Fonctionnalité d'UltraStream|internal-ref]] 
+* [[Liste des fonctionnalités de l'addon|Fonctionnalité-d'UltraStream]] 
 
 
