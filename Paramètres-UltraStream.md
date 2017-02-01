@@ -81,3 +81,50 @@ Il y a 2 valeurs possibles :
 
 Pour désactiver ce paramètre il faut choisir la valeur *None*.
 
+___
+
+## Onglet Paramètre de téléchargement
+
+#### Module de telechargement
+
+#### Repertoire de telechargement
+
+#### MyJD Email
+
+#### MyJD Mot de passe
+
+#### MyJD Device
+
+#### Repertoire temporaire
+
+## Onglet Recherche
+
+### Recherche
+
+#### Utiliser la recherche globale
+
+#### Afficher seulement la recherche globale
+
+### Watamovie
+
+#### Activer la recherche Watamovie
+
+#### Utiliser le skin Estuary
+
+## UltraStream Services
+
+#### Activer le service
+
+#### Actif pour les films
+
+#### Module des films
+
+#### Repertoire des films
+
+#### Actif pour les series
+
+#### Module des series
+
+#### Repertoire des series
+
+## Sources de Streaming
