@@ -65,6 +65,8 @@ Pour activer ce paramètre il est nécessaire de choisir la source d'information
 - TheMovieDb.org
 - Metahandler (Module Kodi pour récupérer les métadonnées, il est préférable d'utiliser cette source)
 
+Si la valeur "Metahandler" est sélectionné alors un nouvel élément dans le menu "Paramètre" sera disponible afin de paramétrer le module "Metahandler".
+
 Pour désactiver ce paramètre il faut choisir la valeur *None*.
 
 #### Nombre de thread pour recuperer les informations (Default: 1)
