@@ -4,8 +4,8 @@ ___
 ####     Choix de l'annuaire de streaming : 
 Dans les paramètres de l'addon vous pouvez modifier l'annuaire de streaming utilisé. Dans ce cas, les menu de l'addon seront modifié pour correspondre à l'annuaire de streaming sélectionné. (Voir Paramètres UltraStream)
 Actuellement les annuaires disponibles sont :
-- DPStream
-- DPStreaming
+- DPStream (Non fonctionnel sur Kodi 16.1 ou inférieur à cause de la version de Python)
+- Streamay
 - Fullmoviz
 - Sokrostream
 - MegaStream
