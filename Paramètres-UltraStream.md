@@ -7,8 +7,8 @@ ___
 
 Ce paramètre est une liste déroulante des différents annuaires de streaming disponible et sélectionnable. 
 Les annuaires actuellement disponibles sont :
-- DPStream
-- DPStreaming
+- DPStream (Non fonctionnel sur Kodi 16.1 ou inférieur à cause de la version de Python)
+- Streamay
 - Fullmoviz
 - Sokrostream
 - MegaStream
